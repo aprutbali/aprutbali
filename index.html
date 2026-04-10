@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <tittle></tittle>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link
+         rel="stylesheet"
+         href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    </head>
+    <body style="background-image: url(https://i.pinimg.com/1200x/59/3e/62/593e62771a16dd54ca99f72fb8cbd48f.jpg);" 
+        class="flex justify-centre h-screen items-center"
+    >
+        
+     <div class="bg-white border px-10 py-8 border-4 border-gray-300 shadow-lg shadow-green-300 rounded-xl animate__animated animate__backInDown m-8 w-80" id="kartu">
+         <h1 class="textl-3xl" >Rahajeng Otonan</h1>
+         <h1 class="textl-4xl text-green-500 font-bold animate__animated animate__pulse animate__infinite">Putu SInta</h1>
+         <button class="p-2 bg-blue-200 rounded hover:bg-green-500 transition ease-in w-full animate__animated animate__delay-1s animate__tada" onclick="ubahKartu()">Klik Disini gess!</button>
+     </div>
+    
+     <script
+            src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.9.1/tsparticles.confetti.bundle.min.js"></script>
+        <script>
+            confetti({
+  particleCount: 100,
+  spread: 70,
+  origin: { y: 0.6 },
+}); 
+
+let kartu=document.getElementById("kartu");
+function ubahKartu() {
+kartu.innerHTML = '<h1 class="font-semibold text-wrap" animate__animated animate__zoomIn>Rahajeng Otonan Kesayangan Bapak dan Ibu, Ni Luh Putu Sinta Jesslyn Sachi, Dumogi Kenak Lan setata Rahayu Lantang Tuwuh Wat Kawat Tulang Besi.</h1>'
+}
+
+        </script>   
+    </body>
+</html>
